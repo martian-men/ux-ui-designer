@@ -4,51 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "6c88ab53617caf8a",
+        "id": "ba23ed5ae6522ed2",
         "type": "tabs",
         "children": [
           {
-            "id": "98f0abdf03111674",
+            "id": "bfabc4338a68ff33",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "W00-D01 — Understand the problem before choosing the solution/Practical - One problem, one alternative.md",
+                "file": "AI for designers/5. Supercharge design workflow with AI.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Practical - One problem, one alternative"
+              "title": "5. Supercharge design workflow with AI"
             }
           },
           {
-            "id": "e52df24ad60235bf",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "W00-D01 — Understand the problem before choosing the solution/images/original_booking_screen.png"
-              },
-              "icon": "lucide-image",
-              "title": "original_booking_screen"
-            }
-          },
-          {
-            "id": "7ac19754e98d15e9",
+            "id": "9d71536325d52c73",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "W00-D01 — Understand the problem before choosing the solution/Friday diagnostic.md",
+                "file": "HCI - The Foundations of UX Design/1. Foundations/1.1 What are the Fundamentals of Human-Computer Interaction.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Friday diagnostic"
+              "title": "1.1 What are the Fundamentals of Human-Computer Interaction"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -126,7 +114,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "W00-D01 — Understand the problem before choosing the solution/Friday diagnostic.md",
+                "file": "W00-D01 — Understand the problem before choosing the solution/Practical - One problem, one alternative.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -145,7 +133,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "W00-D01 — Understand the problem before choosing the solution/Friday diagnostic.md",
+                "file": "W00-D01 — Understand the problem before choosing the solution/Practical - One problem, one alternative.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -188,7 +176,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "W00-D01 — Understand the problem before choosing the solution/Friday diagnostic.md",
+                "file": "W00-D01 — Understand the problem before choosing the solution/Practical - One problem, one alternative.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -215,10 +203,38 @@
       "bases:Create new base": false
     }
   },
-  "active": "7ac19754e98d15e9",
+  "active": "9d71536325d52c73",
   "lastOpenFiles": [
-    "W00-D01 — Understand the problem before choosing the solution/Practical - One problem, one alternative.md",
+    "AI for designers/5. Supercharge design workflow with AI.md",
+    "HCI - The Foundations of UX Design/1. Foundations/1.1 What are the Fundamentals of Human-Computer Interaction.md",
+    "HCI - The Foundations of UX Design/1. Foundations",
+    "HCI - The Foundations of UX Design",
+    "AI for designers/8. Design for AI/8.6 Humanity - centered design.md",
+    "AI for designers/8. Design for AI/8.5 AI design patterns (Microsoft HAX design library).md",
+    "AI for designers/8. Design for AI/8.4 Deliver AI-Powered, Context-Aware, and Personalized UX Your Users Trust.md",
+    "AI for designers/8. Design for AI/8.3 When to include AI.md",
+    "AI for designers/8. Design for AI/8.2 How to design for trust.md",
+    "AI for designers/8. Design for AI/8.1 How to Deal with Bias in AI.md",
+    "AI for designers/6. AI for user research/6.5 Ideation sessions with AI.md",
+    "AI for designers/8. Design for AI",
+    "AI for designers/6. AI for user research/6.4 Generate problem statements with AI.md",
+    "AI for designers/6. AI for user research/6.3 Process user research data with AI.md",
+    "AI for designers/7. AI for prototyping and testing/7.3 AI for testing.md",
+    "AI for designers/7. AI for prototyping and testing/7.2 Iterate your visual design fast.md",
+    "AI for designers/7. AI for prototyping and testing/7.1 Generate wireframes quickly.md",
+    "AI for designers/6. AI for user research/6.1 Market and Competitor Insights.md",
+    "AI for designers/7. AI for prototyping and testing",
+    "AI for designers/6. AI for user research/6.2 AI personas.md",
+    "AI for designers/6. AI for user research.md",
+    "AI for designers/6. AI for user research",
+    "AI for designers/4. Use AI to work smarter, faster and better.md",
+    "AI for designers/3. Generative AI.md",
+    "AI for designers/1. Designing for and with AI.md",
+    "AI for designers/2. What's AI.md",
+    "AI for designers/Designing for and with AI",
+    "AI for designers",
     "W00-D01 — Understand the problem before choosing the solution/Friday diagnostic.md",
+    "W00-D01 — Understand the problem before choosing the solution/Practical - One problem, one alternative.md",
     "W00-D01 — Understand the problem before choosing the solution/images/original_booking_screen.png",
     "W00-D01 — Understand the problem before choosing the solution/images/alternative_booking_screen.png",
     "W00-D01 — Understand the problem before choosing the solution/images",
